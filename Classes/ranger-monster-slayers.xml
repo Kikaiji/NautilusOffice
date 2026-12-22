@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="ranger-monster-slayers.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/ranger-monster-slayers.xml" />
+        </update>
+    </info>
     <element name="Monster Slayer" type="Archetype" source="Nautilus Office" id="ID_NO_ARCHETYPE_MONSTER_SLAYER">
         <supports>Ranger Archetype</supports>
         <description>

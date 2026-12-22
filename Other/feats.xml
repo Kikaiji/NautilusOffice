@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="feats.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/feats.xml" />
+        </update>
+    </info>
     <element name="Divine Conviction" type="Feat" source="Nautilus Office" id="ID_NO_FEAT_DIVINE_CONVICTION">
         <prerequisite>12th level</prerequisite>
         <requirements>[level:12]</requirements>

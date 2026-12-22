@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="deities.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/deities.xml" />
+        </update>
+    </info>
     <element name="Illusia" type="Deity" source="Nautilus Office" id="ID_NO_DEITY_ILLUSIA">
         <description>
             <p class="flavor">God of Illusions and Love</p>

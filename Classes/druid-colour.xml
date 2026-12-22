@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="druid-colour.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/druid-colour.xml" />
+        </update>
+    </info>
     <element name="Circle of Colour" type="Archetype" source="Nautilus Office" id="ID_NO_CIRCLE_OF_COLOUR">
         <supports>Druid Circle</supports>
         <description>

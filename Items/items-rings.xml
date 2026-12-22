@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="items-rings.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-rings.xml" />
+        </update>
+    </info>
     <element name="Ring of Rejuvination" type="Magic Item" source="Nautilus Office" id="ID_NO_MAGIC_ITEM_RING_OF_REJUVINATION">
         <description>
             <p><i>A plain ring made of silver with a sigil of Sune carved on the inside of it.</i></p>

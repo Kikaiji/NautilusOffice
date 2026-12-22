@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<elements>	
+<elements>
+	<info>
+        <update version="0.0.1">
+            <file name="warlock-the-voice.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/warlock-the-voice.xml" />
+		</update>
+    </info>	
 	<element name="The Voice" type="Archetype" source="Nautilus Office" id="ID_NO_ARCHETYPE_THE_VOICE">
 		<supports>Otherworldly Patron</supports>
 		<description>

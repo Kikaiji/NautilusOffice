@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="race-awoken.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-awoken.xml" />
+        </update>
+    </info>
     <element name="Awoken" type="Race" source="Nautilus Office" id="ID_NO_RACE_AWOKEN">
         <description>
             <p>Death comes for us all, with no mortal ever knowing when it's truly their time. Yet, sometimes death misses, with the individual managing to dodge the slash of her scythe. They have awoken anew with a decaying and dead body, but a willing soul.</p>

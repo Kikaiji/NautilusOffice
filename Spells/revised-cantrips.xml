@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+          <file name="revised-cantrips.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Spells/revised-cantrips.xml" />
+        </update>
+    </info>
     <element name="Blade Ward" type="Spell" source="Nautilus Office" id="ID_NO_SPELL_BLADE_WARD">
     <supports>Bard, Sorcerer, Warlock, Wizard</supports>
     <description>
