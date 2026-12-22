@@ -2,13 +2,13 @@
 <index>
 	<info>
         <name>Nautilus Office</name>
-        <update version="0.0.1" >
-            <file name="nautilus-office.index" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/nautilus-office.index" />
-        </update>
         <description>
             <p><strong><em>Praise the stars, for they are merciful tonight</em></strong></p>
 			<p>Blip blop, your dick is now a knob!</p>
         </description>
+        <update version="0.0.1" >
+            <file name="nautilus-office.index" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/nautilus-office.index" />
+        </update>
     </info>
     <files>
         <file name="druid-colour.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/druid-colour.xml" />
