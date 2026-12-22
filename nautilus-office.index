@@ -2,11 +2,24 @@
 <index>
 	<info>
         <name>Nautilus Office</name>
+        <update version="0.0.1">
         <description>
             <p><strong><em>Praise the stars, for they are merciful tonight</em></strong></p>
 			<p>Blip blop, your dick is now a knob!</p>
         <description>
     </info>
     <files>
+        <file name="druid-colour.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/druid-colour.xml" />
+        <file name="ranger-monster-slayers.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/ranger-monster-slayers.xml" />
+        <file name="warlock-the-voice.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Classes/warlock-the-voice.xml" />
+        <file name="items-rings.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-rings.xml" />
+        <file name="items-stringed-instruments.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-stringed-instruments.xml" />
+        <file name="items-wondrous-items.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-wondrous-items.xml" />
+        <file name="background-travelling-entertainer.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/background-travelling-entertainer.xml" />
+        <file name="deities.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/deities.xml" />
+        <file name="feats.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/feats.xml" />
+        <file name="race-ancient-harpy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-ancient-harpy.xml" />
+        <file name="race-awoken.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-awoken.xml" />
+        <file name="revised-cantrips.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Spells/revised-cantrips.xml" />
     </files>
 </index>
