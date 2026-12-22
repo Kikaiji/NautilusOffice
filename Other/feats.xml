@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="Divine Conviction" type="Feat" source="Nautilus Office" id="ID_NO_FEAT_DIVINE_CONVICTION">
+        <prerequisite>12th level</prerequisite>
+        <requirements>[level:12]</requirements>
+        <description>
+            <p><i>Prerequisites: 12th level, a deep connection with a deity</i></p>
+            <p><b><i>Blessed by a divine force, you may take on an aspect of their craft and might</i></b></p>
+            <p class="indent"><b><i>Mender:</i></b> You learn the 'Meding' cantrip. Additionally, you gain proficiency with one type of artisan's tools of your choice, and you may use that tool as a spellcasting focus for any spell you cast.</p>
+            <p class="indent"><b><i>Humble Creation:</i></b> While working on an object using the artisan's tools chosen from this feat, you may attempt to intertwine a spark of divinity inside of them. You must provide an item, any resources it may take to create, and a vial filled with the blood of the deity you wish to attribute the item to.</p>
+            <p class="indent">The item you create with this feature is as varied as your methods to create it. Describe the item to your DM, and your DM will tell you exactly what you need.</p>
+            <p class="indent">If you successfully create an item, it gains the 'uncommon' status, and requires attunement. <b>The item can be further upgraded.</b></p>
+        </description>
+        <rules>
+            <grant type="spell" id="ID_NO_SPELL_MENDING"/>
+        </rules>
+    </element>
+
+    <element name="Until I Am Done" type="Feat" source="Nautilus Office" id="ID_NO_FEAT_UNTIL_I_AM_DONE">
+        <prerequisite>12th level</prerequisite>
+        <requirements>[level:12]</requirements>
+        <description>
+            <p><i>Prerequisites: 12th level</i></p>
+            <p><b><i>You forgo your own safety, fighting until your dying breath.</i></b></p>
+            <p>Whenever you hit 0 hitpoints, you do not become incapacitated or fall unconscious, instead you enter a state of pure bloodlust, fear, or duty</p>
+            <p>While on 0 hitpoints, once per turn, you can perform one of these actions</p>
+            <ul>
+                <li>Move up to half your speed.</li>
+                <li>Take an attack action.</li>
+                <li>Cast a spell as long as it doesn't require monetary components</li>
+            </ul>
+            <p>As a price, at the end of your turn, you must make a death saving throw of DC15 or suffer two failed death saves instead of 1</p>
+        </description>
+    </element>
+
+    <element name="Chosen of a Deity" type="Feat" source="Nautilus Office" id="ID_NO_FEAT_CHOSEN_OF_A_DEITY">
+        <prerequisite>12th level</prerequisite>
+        <requirements>[level:12]</requirements>
+        <description>
+            <p><i>Prerequisites: 12th level, being pronounced as the chosen of a Deity.</i></p>
+            <p><b><i>You are granted the title of a chosen, therefore forever tying you to the deity that patrons over you.</i></b></p>
+            <p>You designate an item to be your chosen relic. This relic gains certain benefits depending on what the the relic is. You can only have one relic on you at once. For anyone <i>but</i> you, the relic requires attunement</p>
+            <ul>
+                <li><b>Armour:</b> An armour of a chosen is a magical armour that gives its wearer immunity to the frigthened condition. Additionally, you gain resistance to the signature damage type of the deity</li>
+                <li><b>Weapon:</b> A weapon of a chosen is a magical weapon, using the preferred ability modifier to attack rolls and to damage. Additionally, the weapon's base damage can be switched to the signature damage of the relative deity.</li>
+                <li><b>Item:</b> An item of a chosen is a magical item that has a minor boon of the relative deity applied to it. The boon is chosen by the deity.</li>
+            </ul>
+        </description>
+    </element>
+</elements>

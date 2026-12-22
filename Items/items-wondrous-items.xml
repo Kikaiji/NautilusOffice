@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="All-Purpose Tool" type="Magic Item" source="Nautilus Office" id="ID_NO_MAGIC_ITEM_ALL_PURPOSE_TOOL">
+        <description>
+            <p><i>A small switchblade that is marked with a rune of Gond, god of the crafts.</i></p>
+            <p>As a bonus action, the owner of the tool may change the knife into a tool of their choice from the list of artisans tools. They are proficient with any tool they summon in this way. If they are already proficient with the tool they call upon, they add double their proficiency.</p>
+            <p>As an action, the tool can cast <i>mending</i> on a nonmagical object.</p>
+        </description>
+        <setters>
+            <set name="category">Wondrous Items</set>
+            <set name="type">Wondrous Item</set>
+            <set name="rarity">Uncommon</set>
+        </setters>
+    </element>
+</elements>

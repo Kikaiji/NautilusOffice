@@ -1,0 +1,92 @@
+<elements>
+    <element name="Travelling Entertainer" type="Background" source="Nautilus Office" id="ID_NO_BACKGROUND_TRAVELLING_ENTERTAINER">
+        <description>
+            <p>Years of travelling around cities and towns has led you to gather some skills, and being an entertainer can come with obstacles. Your charm and learning have you helped you survive so far, even if it requires some shady business.</p>
+            <ul class="unstyled">
+                <li><strong>Skill Proficiencies:</strong> (Two of your choice), Performance, Persuasion, Sleight of Hand, Acrobatics, Survival</li>
+                <li><strong>Languages:</strong> One of your choice</li>
+                <li><strong>Instrument:</strong> One of your choice</li>
+            </ul>
+            <h5>TRAVELLING ENTERTAINER SPECIALTY ROUTINES</h5>
+                <p>In your travels, you tend to have a routine that you tout in an effort to become renowned, slowly featuring your craft. Choose a few or roll a d10 to decide your speciality routine:</p>
+                <table>
+                    <thead>
+                        <tr><td class="col-10">d10</td><td>Travelling Entertainer Speciality</td></tr>
+                    </thead>
+                    <tr><td>1</td><td>Musician</td></tr>
+                    <tr><td>2</td><td>Singer</td></tr>
+                    <tr><td>3</td><td>Dancer</td></tr>
+                    <tr><td>4</td><td>Magician</td></tr>
+                    <tr><td>5</td><td>Poet</td></tr>
+                    <tr><td>6</td><td>Storyteller</td></tr>
+                    <tr><td>7</td><td>Fortune Teller</td></tr>
+                    <tr><td>8</td><td>Jester</td></tr>
+                    <tr><td>9</td><td>Hoe</td></tr>
+                    <tr><td>10</td><td>Orator</td></tr>
+                </table>
+                <div element="ID_NO_BACKGROUND_FEATURE_TRAVELLING_ARTIST"/>
+                <p>All entertainers have a love for the arts, yours just happens to come with a side of worldliness and a sense of adventure. In your travels, your strive for reaching as many people as possible sends you to wild places to perform.</p>
+        </description>
+        <setters>
+            <set name="short">Instrument, Language, 2 Skills</set>
+        </setters>
+        <rules>
+            <select type="Proficiency" name="Musical Instrument (Travelling Entertainer)" supports="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLIN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_DOUBLE_BASS|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_FIDDLE|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLA|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_ERHU|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HARP|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HURDY_GURDY|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_PSALTERY|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_QANUN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_GUITAR|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BANJO|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BASS|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SITAR|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SHAMISEN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_UKULELE"/>
+            <select type="Proficiency" name="Proficiencies (Travelling Entertainer)" number="2" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_SLEIGHT_OF_HAND|ID_PROFICIENCY_SKILL_SURVIVAL"/>
+            <select type="Language" name="Language (Travelling Entertainer)" supports="Standard||Exotic"/>
+            <select name="Specialties" type="List" optional="true">
+                <item id="1">Musician</item>
+                <item id="2">Singer</item>
+                <item id="3">Dancer</item>
+                <item id="4">Magician</item>
+                <item id="5">Poet</item>
+                <item id="6">Storyteller</item>
+                <item id="7">Fortune Teller</item>
+                <item id="8">Jester</item>  
+                <item id="9">Hoe</item>
+                <item id="10">Orator</item>
+            </select>
+            <select name="Personality Trait" type="List" number="2">
+                <item id="1">I've had my fair share of arguments, don't give me a reason to start if you can't deal with it.</item>
+                <item id="2">I have a story from just about anywhere people are, provided my memory serves me well.</item>
+                <item id="3">I want to spread my art as far as I can, in hopes of becoming famous.</item>
+                <item id="4">I don't mind where I end up, as long as people are enjoying my art.</item>
+                <item id="5">My confidence makes it just as easy for me to make friends as it is to make enemies.</item>
+                <item id="6">I'm perfectly open to reason, as long as you tell me the truth. The WHOLE truth.</item>
+                <item id="7">I don't like starting drama, but I'll be damned if it isn't fun to watch from the side.</item>
+                <item id="8">I can change the mood in a room like flipping a switch, just pray its for a lighter mood.</item>
+            </select>
+            <select name="Ideal" type="List">
+                <item id="1">Joy. I play for the joy of others, not just myself. (Good)</item>
+                <item id="2">Equity. Art knows not the difference between good and evil, I treat it as such. (Neutral)</item>
+                <item id="3">Fame. I will go anywhere, and perform for anyone, and do anything for fame. (Evil)</item>
+                <item id="4">Care. It is very easy to end up in the wrong place at the wrong time, I do my best to avoid that. (Lawful)</item>
+                <item id="5">Riot. I actively go out of my way to crank up the energy, even not-so-nice energy. (Chaotic)</item>
+                <item id="6">Empathy. For art to come from within, art must also draw from others. (Any)</item>
+            </select>
+            <select name="Bond" type="List">
+                <item id="1">I love, and live for my family, as they taught me all I know, I will make them proud.</item>
+                <item id="2">There is someone I met on my travels I wish dearly to return to, but I cannot find them again.</item>
+                <item id="3">I am searching for a place to live, as where I started cannot be returned to.</item>
+                <item id="4">I have landed myself in the bad books of someone powerful via a performance, and wish to undo this wrongdoing.</item>
+                <item id="5">I am trying to find my style within my craft, and travelling the world seems like the best way to find it.</item>
+                <item id="6">I am carrying on the legacy of a loved one passed, trying to find solace in the world.</item>
+            </select>
+            <select name="Flaw" type="List">
+                <item id="1">I have a sharp tongue, and struggle to hold it when I need to most.</item>
+                <item id="2">My confidence comes crumbling down at the first sign of conflict.</item>
+                <item id="3">I may act differently, but I neither forgive, nor forget.</item>
+                <item id="4">Chaos is far more lively than order, and I will both sow and reap it.</item>
+                <item id="5">Violence isn't the answer, it's a question, and oftentimes, the answer is yes.</item>
+                <item id="6">I am horribly competitive, to a degree that goes beyond healthy.</item>
+            </select>
+        </rules>
+    </element>
+
+    <element name="Travelling Artist" type="Background Feature" source="Nautilus Office" id="ID_NO_BACKGROUND_FEATURE_TRAVELLING_ARTIST">
+        <supports>Background Feature</supports>
+        <description>
+            <p> Your people are known across the land and sea, and without any issue you may secure yourself a spot in any tavern/establishment in exchange for entertainment provided to the visitors.</p>
+        </description>
+    </element>
+</elements>

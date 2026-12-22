@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Monster Slayer" type="Archetype" source="Nautilus Office" id="ID_NO_ARCHETYPE_MONSTER_SLAYER">
+        <supports>Ranger Archetype</supports>
+        <description>
+            <p>Rangers of the Slayer Conclave seek out vampires, dragons, evil fey, fiends, and other powerful magical threats. Trained in a variety of arcane and divine techniques to overcome such monsters, slayers are experts at unearthing and defeating mighty foes.</p>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_MYSTICISM"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_EYE"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_EXTRA_ATTACK"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SUPERNATURAL_DEFENSE"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_RELENTLESS_SLAYER"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_COUNTER"/>
+        </description>
+        <rules>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_MYSTICISM" level="1"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_EYE" level="3"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_EXTRA_ATTACK" level="5"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SUPERNATURAL_DEFENSE" level="7"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_RELENTLESS_SLAYER" level="11"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_COUNTER" level="15"/>
+        </rules>
+    </element>
+
+    <element name="Slayer's Mysticism" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_MYSTICISM">
+        <supports>Ranger</supports>
+        <description>
+            <p>You learn an additional spell when you reach certain levels in this class, as shown in the Slayer Spells table. The spell counts as a ranger spell for you but doesn’t count against the number of ranger spells you know.</p>
+            <h5>SLAYER SPELLS</h5>
+                <table>
+                    <thead>
+                        <tr><td>Ranger Level</td></tr>
+                    </thead>
+                    <tr><td>3rd</td><td><em>Protection from Good and Evil</em></td></tr>
+                    <tr><td>5th</td><td><em>Zone of Truth</em></td></tr>
+                    <tr><td>9th</td><td><em>Magic Circle</em></td></tr>
+                    <tr><td>13th</td><td><em>Banishment</em></td></tr>
+                    <tr><td>17th</td><td><em>Planar Binding</em></td></tr>
+                </table>
+        </description>
+        <sheet display="false"/>
+        <spellcasting name="Ranger" extend="true">
+            <extend>ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD</extend>
+            <extend>ID_PHB_SPELL_ZONE_OF_TRUTH</extend>
+            <extend>ID_PHB_SPELL_MAGIC_CIRCLE</extend>
+            <extend>ID_PHB_SPELL_BANISHMENT</extend>
+            <extend>ID_PHB_SPELL_PLANAR_BINDING</extend>
+        </spellcasting>
+    </element>
+
+    <element name="Slayer's Eye" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_EYE">
+        <description>
+        <p>Starting at 3rd level, you gain the ability to study and unravel a creature’s defenses. As a bonus action, choose one creature you can see within 120 feet of you. You immediately learn the target’s vulnerabilities, immunities, and resistances. You also learn any special effects triggered when the target takes damage, such as fire damage halting its regeneration.</p>
+        <p></p>
+        <p>In addition, the first time each turn you hit the target with a weapon attack, the target takes an extra 1d6 damage from the weapon.</p>
+        <p></p>
+        <p>This benefit lasts until you target a different creature with this feature or until you finish a short or long rest.</p>
+        </description>
+    </element>
+
+    <element name="Extra Attack" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_EXTRA_ATTACK">
+        <description>
+        <p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.</p>
+        </description>
+    </element>
+
+    <element name="Supernatural Defense" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SUPERNATURAL_DEFENSE">
+        <description>
+        <p>At 7th level, you gain extra resilience against your prey’s assaults on your mind and body. Whenever the target of your Slayer’s Eye forces you to make a saving throw, add 1d6 to your roll.</p>
+        </description>
+    </element>
+
+    <element name="Relentless Slayer" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_RELENTLESS_SLAYER">
+        <description>
+        <p>At 11th level, you gain the ability to foil your foe’s ability to escape. Your study of folklore and arcane knowledge gives you a key insight to keep your prey cornered. If the target of your Slayer’s Eye attempts to teleport, change its shape, travel to another plane of existence, or turn gaseous, you can use your reaction to make a Wisdom check contested by a Wisdom check made by the target. To use this ability, you must be able to see the target and need to be within 30 feet of it. If you succeed, you foil its attempt, causing it to waste the action, bonus action, or reaction it used.</p>
+        </description>
+    </element>
+
+    <element name="Slayers Counter" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_MONSTER_SLAYER_SLAYERS_COUNTER">
+        <description>
+        <p>At 15th level, you gain the ability to counterattack when your prey tries to sabotage you. If the target of your Slayer’s Eye forces you to make a saving throw, you can use your reaction to make one weapon attack against it. You make this attack immediately before making the saving throw. If the attack hits, your save automatically succeeds, in addition to the attack’s normal effects</p>
+        </description>
+    </element>
+</elements>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="Ring of Rejuvination" type="Magic Item" source="Nautilus Office" id="ID_NO_MAGIC_ITEM_RING_OF_REJUVINATION">
+        <description>
+            <p><i>A plain ring made of silver with a sigil of Sune carved on the inside of it.</i></p>
+            <p>Upon attuning to the ring, the wearer is changed in accordance to their wishes. Gender, height, weight, deformities and physical appearance of the wearer morphs to the desired appearance and stays the same until the ring is taken off. Race of the wearer cannot be changed.</p>
+            <p><i>If the creature sees nothing wrong with its appearance, the ring doesn't work</i></p>
+            <p><strong>This ring has 5 charges, and it regains 1d4 expended charges daily at dawn</strong></p>
+            <p>Expending 3 charges casts 'Alter Self' upon the wearer, but the wearer can only use its <strong>'change appearance'</strong> feature. The wearer may increase the duration of the spell by 3 hours for each charge they expend on top of the ring's effect.</p>
+        </description>
+        <setters>
+            <set name="category">Rings</set>
+            <set name="type">Ring</set>
+            <set name="rarity">Uncommon</set>
+            <set name="slot">Ring</set>
+            <set name="equippable">true</set>
+            <set name="attunement">true</set>
+        </setters>
+    </element>
+</elements>

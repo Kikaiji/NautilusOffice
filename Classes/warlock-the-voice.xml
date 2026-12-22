@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>	
+	<element name="The Voice" type="Archetype" source="Nautilus Office" id="ID_NO_ARCHETYPE_THE_VOICE">
+		<supports>Otherworldly Patron</supports>
+		<description>
+			<p>The quietest of passengers, the voice, forever present, yet no one pays it any heed. It inhabits the darkest corners of one's consciousness, singing its tiny melody to either irk people into the light or ure them towards madness. The plane of existence of the voice is yet to be known, existing somewhere between real and dream.</p>
+			<p class="indent">For the most part, it relies on others to spread its voice, while being just a tiny whisper of their follower's ocean.</p>
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_EXPANDED_SPELL_LIST" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ELDRITCH_JEST" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ADDITIONAL_SKILL" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_FORGOTTEN_MELODY" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_GRASP_OF_THE_ANCIENT" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_VOICES_OF_OLD_AND_NEW" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_FINAL_CODA" />
+			<div element="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_SONG_OF_REQUIEM" />
+		</description>
+		<rules>
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_EXPANDED_SPELL_LIST" level="1" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ELDRITCH_JEST" level="1" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ADDITIONAL_SKILL" level="1" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_FORGOTTEN_MELODY" level="1" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_GRASP_OF_THE_ANCIENT" level="6" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_VOICES_OF_OLD_AND_NEW" level="10" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_FINAL_CODA" level="14" />
+			<grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_SONG_OF_REQUIEM" level="17" />
+		</rules>
+	</element>
+
+	<element name="Expanded Spell List" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_EXPANDED_SPELL_LIST">
+		<supports>Warlock</supports>
+		<description>
+			<p><em>1st-level The Voice feature</em></p>
+			<p>The Voice lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.</p>
+			<h5>The Voice Expanded Spell List</h5>
+			<table>
+				<thead>
+					<tr><td>Spell Level</td><td>Spells</td></tr>
+				</thead>
+				<tr><td>1st</td><td><em>dissonant whispers, puppet</em></td></tr>
+				<tr><td>2nd</td><td><em>crown of madness, mirror image</em></td></tr>
+				<tr><td>3rd</td><td><em>major image, enemies abound</em></td></tr>
+				<tr><td>4th</td><td><em>Raulothim's psychic lance, greater invisibility</em></td></tr>
+				<tr><td>5th</td><td><em>dominate person, creation</em></td></tr>
+			</table>
+		</description>
+		<sheet display="false">
+			<description> The Voice lets you choose from an expanded list of spells when you learn a warlock spell.</description>
+		</sheet>
+		<spellcasting name="Warlock" extend="true">
+			<extend>ID_PHB_SPELL_DISSONANT_WHISPERS</extend>
+			<extend>ID_WOTC_UA20170403_SPELL_PUPPET</extend>
+			<extend>ID_PHB_SPELL_CROWN_OF_MADNESS</extend>
+			<extend>ID_PHB_SPELL_MIRROR_IMAGE</extend>
+			<extend>ID_PHB_SPELL_MAJOR_IMAGE</extend>
+			<extend>ID_XGTE_SPELL_ENEMIES_ABOUND</extend>
+			<extend>ID_WOTC_FTOD_SPELL_RAULOTHIMS_PSYCHIC_LANCE</extend>
+			<extend>ID_PHB_SPELL_GREATER_INVISIBILITY</extend>
+			<extend>ID_PHB_SPELL_DOMINATE_PERSON</extend>
+			<extend>ID_PHB_SPELL_CREATION</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Eldritch Jest" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ELDRITCH_JEST">
+		<description>
+			<p><em>1st-level Voice feature</em></p>
+			<p>When you choose this patron at 1st level, you learn the Mind Sliver cantrip. It counts as warlock cantrip for you, but it doesn’t count against your number of cantrips known.</p>
+		</description>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_TCOE_SPELL_MIND_SLIVER" spellcasting="Warlock"/>
+		</rules>
+	</element>
+
+	<element name="Additional Skill" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_ADDITIONAL_SKILL">
+		<description>
+			<p>Additionally, at 1st level, you gain proficiency with one stringed instrument of your choice.</p>
+		</description>
+		<rules>
+		<select type="Proficiency" name="Stringed Instrument (The Voice)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_DULCIMER|ID_PROFICIENCY_TOOL_PROFICIENCY_LUTE|ID_PROFICIENCY_TOOL_PROFICIENCY_LYRE|ID_PROFICIENCY_TOOL_PROFICIENCY_VIOL|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLIN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_DOUBLE_BASS|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_FIDDLE|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLA|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_ERHU|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HARP|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HURDY_GURDY|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_PSALTERY|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_QANUN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_GUITAR|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BANJO|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BASS|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SITAR|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SHAMISEN|ID_NO_PROFICIENCY_TOOL_PROFICIENCY_UKULELE" number="1"/>
+		</rules>
+	</element>
+
+	<element name="Forgotten Melody" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_FORGOTTEN_MELODY">
+		<description>
+			<p><em>1st-level Pact feature</em></p>
+			<p>Starting at 1st level, you may use an action to summon up to 5 illusionary intruments, which play a song of your chosing. The instruments cannot interact with the world, passing through solid objects and do not take up space.</p>
+			<p class="indent">You may expend a spell slot to empower the song to have one of the following traits:</p>
+		<table>
+			<thead>
+				<tr><td>Voice</td><td>Effect</td></tr>
+			</thead>
+			<tr><td>The Voice of Remorse</td><td><em>You target a creature within 60 ft. of you, forcing it to perform a Charisma saving throw. On a failed save, you calm the creature if it was hostile to you, making it more willing to resolve things peacefully. You gain advantage on persuasion rolls when talking to this creature for 1 minute.</em></td></tr>
+			<tr><td>The Voice of Vengeance</td><td><em>You target a creature within 60 ft. of you which has damaged either you or your ally, forcing it to perform a Wisdom saving throw. On a failed save, the creature takes 2d6 physic damage.</em></td></tr>
+			<tr><td>The Voice of Phobia</td><td><em>You target a creature within 60 ft. of you, forcing it to perform an Intelligence saving throw. On a failed save, you learn of the creature's greatest fear and as a bonus action you may choose to morph your body and surrounding to mirror the fear. The changed form is only visible to you and the effected creature. As a bonus action you may choose to afflict the 'frightened' condition on the creature for one round.</em></td></tr>
+		</table>
+		</description>
+		<sheet usage="{{Forgotten Melody:count}}/Long Rest" action="Action">
+		</sheet>
+		<rules>
+			<stat name="Forgotten Melody:count" value="1"/>
+			<stat name="Forgotten Melody:count" value="charisma:modifier"/>
+		</rules>
+		<description>
+			<p><b>For each spell slot above 1, you many target one additional creature or increase its damage by 1d6.</b></p>
+			<p>You can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.</p>
+		</description>
+	</element>
+
+	<element name="The Grasp of the Ancient" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_GRASP_OF_THE_ANCIENT">
+		<description>
+		<p><em>6th level Voice feature</em></p>
+		<p> Starting at level 6, your patron grants you resistance to necrotic damage.</p>
+		<p> You also gain advantage against being charmed or frightened. </p>
+		</description>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+		<sheet action="reaction">
+			<description> You have advantage on saving throws against being charmed or frightened.</description>
+		</sheet>
+	</element>
+
+	<element name="Voices of the Old and New" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_VOICES_OF_OLD_AND_NEW">
+		<description>
+		<p><em>10th level Voice feature</em></p>
+		<p>At 10th level, you can use your action to close your eyes, making a radiant, glowing eyes appear all over you, making you blind to your true surroundings, while giving insight into the future or the past. The transformation lasts for up to 1 minute, with very consecutive minute dealing you 2d4 psychic damage.</p>
+		<p>While in this form, you may use an action to travel back or forward in time, observing the surroundings. You are unable to make changes.</p>
+		<p>Once you use this feature, you can't use it again until you finish a long rest.</p>
+		</description>
+	</element>
+
+	<element name="The Final Coda" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_FINAL_CODA">
+		<description>
+		<p><em>14th level Voice feature</em></p>
+		<p>At 14th level, you gain two new songs of the Forgotten Melody:</p>
+		<table>
+			<thead>
+				<tr><td>Voice</td><td>Effect</td></tr>
+			</thead>
+			<tr><td>The Voice of Hate</td><td><em>You target a creature within 60 ft. of you, forcing it to perform a Wisdom saving throw. On a failed save, you force the creature to attack its nearest ally, giving it advantage on attack rolls and ability checks which would harm its ally. The effect lasts while you are actively concentrating on playing the song and as long as the target can hear the music.</em></td></tr>
+			<tr><td>The Voice of Wishes</td><td><em>You target a creature within 60 ft. of you, forcing it to perform a Wisdom saving throw. On a failed save, you charm the creature, making it perceive the world as one of its wildest dreams and desires. The creature stops attacking, enetring delirium of wishful bliss. The effect lasts while you are actively concentrating on playing the song and as long as the target can hear the music.</em></td></tr>
+		</table>
+		</description>
+			<sheet usage="{{The Final Coda:count}}/Long Rest" action="Action">
+		</sheet>
+		<rules>
+			<stat name="The Final Coda:count" value="1"/>
+			<stat name="The Final Coda:count" value="charisma:modifier"/>
+		</rules>	
+	</element>
+
+	<element name="The Song of Requiem" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_THE_VOICE_THE_SONG_OF_REQUIEM">
+		<description>
+		<p><em>17th level voice feature</em></p>
+		<p>At level 17th, you gain a final Forgotten Melody:</p>
+		<table>
+			<thead>
+				<tr><td>Voice</td><td>Effect</td></tr>
+			</thead>
+			<tr><td>The Voice of Memory</td><td><em>You target a creature on the space plane of existence as you, forcing it to perform a Intelligence saving throw. On a failed save, the creature's existance is modified to your chosing. You cannot kill or erase the creature, but you can change the way it behaves, thinks or perceives itself. You may only play this song thrice in your life.</em></td></tr>
+		</table>
+		</description>
+			<sheet usage="{{The Song of Requiem:count}}" action="Action">
+		</sheet>
+		<rules>
+			<stat name="The Song of Requiem:count" value="3" />
+		</rules>
+	</element>
+</elements>	

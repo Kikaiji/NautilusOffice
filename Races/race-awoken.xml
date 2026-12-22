@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Awoken" type="Race" source="Nautilus Office" id="ID_NO_RACE_AWOKEN">
+        <description>
+            <p>Death comes for us all, with no mortal ever knowing when it's truly their time. Yet, sometimes death misses, with the individual managing to dodge the slash of her scythe. They have awoken anew with a decaying and dead body, but a willing soul.</p>
+            <h4>AWOKEN FEATURES</h4>
+            <p></p>
+            <p class="indent"><b><i>Ability Score Increase. </i></b>Increase one ability score by 2, and increase a different one by 1.</p>
+            <p class="indent"><b><i>Type. </i></b>Humanoid, as well as Undead.</p>
+            <p class="indent"><b><i>Size. </i></b>Medium</p>
+            <p class="indent"><b><i>Speed. </i></b>30 feet</p>
+            <p class="indent"><b><i>Darkvision. </i></b>You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light.</p>
+            <p class="indent"><b><i>Deathless Nature. </i></b>You have escaped death, a fact represented by the following benefits:</p>
+            <ul>
+                <li>You have advantage on saving throws against <b>disease</b> and <b>being poisoned</b>, and you have resistance to <b>poison and necrotic damage</b>.</li>
+                <li>You have advantage on <b>death saving throws</b>.</li>
+                <li>You need less sustenance than an ordinary mortal. You can comfortably survive without food or water for days equal to 1 + your proficiency bonus, but after that your body will start to rapidly decay due to bugs and maggots, decreasing your hit point maximum by one hit die each day spent without any sustenance.</li>
+                <li>You need less air and can ignore the need to breathe for 1 hour. You do not suffocate, instead your body starts to break apart, decreasing your hit point maximum by one hit die each additional hour spent without air.</li>
+                <li>You can finish a long rest in 4 hours if you spend those hours in an inactive, motionless state, during which you retain consciousness.</li>
+                <li>You do not age and remain the way you were when you first awoke, but if your body is not upkept you will start to rapidly decompose.</li>
+            </ul>
+            <p class="indent"><b><i>Curse of Undeath. </i></b>You gain vulnerability to <b>radiant damage</b>. Effects that target undead also work on you, such as various Undeath Wards, <i>Turn Undead, Magic Circle,</i> etc. However, other undead may consider you one of them and be indifferent to your presence until provoked or ordered otherwise.</p>
+            <p class="indent"><b><i>Knowledge from a Past Life. </i></b>You temporarily remember sporadic glimpses of the past, perhaps faded memories from ages ago or a previous life. When you make an ability check that uses a skill, you can roll a d6 and add the number rolled to the check. You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
+            <p class="indent"><b><i>Languages. </i></b>You can speak, read, and write Common and one other language that you and your DM agree is appropriate for the character.</p>
+
+            <h4>SIMILAR RACES FOR USE</h4>
+            <ul>
+                <li>UA Reborn (some traits)</li>
+                <li>Awoken Undead (Warlock Homebrew)(Has vulnerabilities)</li>
+            </ul>
+        </description>
+
+        <rules>
+            <stat name="wisdom" value="2"/>
+            <stat name="constitution" value="1"/>
+            <grant type="Racial Trait" id="ID_WOTC_UA20210126_RACIAL_TRAIT_DHAMPIR_TYPE_HUMANOID_AND_UNDEAD"/>
+            <grant type="Size" id="ID_SIZE_MEDIUM"/>
+            <stat name="Innate Speed" value="30" bonus="base"/>
+            <grant type="Vision" id="ID_VISION_DARKVISION"/>
+            <grant type="Language" id="ID_LANGUAGE_COMMON"/>
+            <select type="Language" name="Language (Awoken)" supports="Starting||Exotic"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_DEATHLESS_NATURE"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_CURSE_OF_UNDEATH"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_KNOWLEDGE_FROM_A_PAST_LIFE"/>
+        </rules>
+    </element>
+
+    <element name="Deathless Nature" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_DEATHLESS_NATURE">
+        <description>
+            <p>You have advantage on saving throws against disease and being poisoned. You are resistant to posion and necrotic damage.</p>
+        </description>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON"/>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC"/>
+        </rules>
+    </element>
+
+    <element name="Curse of Undeath" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_CURSE_OF_UNDEATH">
+        <description>
+            <p>You are vulnerable to radiant damage. Spells that effect undead also effect you.</p>
+        </description>
+    </element>
+
+    <element name="Knowledge from a Past Life" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_KNOWLEDGE_FROM_A_PAST_LIFE">
+        <description>
+            <p>When making an ability check that uses a skill, you can roll a d6 and add the number rolled to the check. This can be done a number of times equal to your proficiency bonus, resetting on a long rest. </p>
+        </description>
+        <sheet usage="{{Proficiency}}/Long Rest"/>
+        <rules>
+            <stat name="Knowledge from a Past Life:count" value="proficiency" bonus="Knowledge from a Past Life"/>
+        </rules>
+    </element>
+</elements>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="Illusia" type="Deity" source="Nautilus Office" id="ID_NO_DEITY_ILLUSIA">
+        <description>
+            <p class="flavor">God of Illusions and Love</p>
+        </description>
+        <setters>
+            <set name="setting">Vestus</set>
+            <set name="alignment">CN</set>
+            <set name="domains">Illusions, Love</set>
+            <set name="symbol">Eye, Violins, Black Roses, Orange (colour)</set>
+            <set name="gender">Pangender</set>
+        </setters>
+        <sheet>
+            <description>God of Illusions and Love</description>
+        </sheet>
+    </element>
+    
+    <element name="Krov" type="Deity" source="Nautilus Office" id="ID_NO_DEITY_KROV">
+        <description>
+            <p class="flavor">Goddess of Warriors, War and Justice</p>
+        </description>
+        <setters>
+            <set name="setting">Vestus</set>
+            <set name="alignment">CN</set>
+            <set name="domains">Warriors, War, Justice</set>
+            <set name="symbol">Elongated Hexagon Ruby, Dragon facing right, Scales, Sword in the Ground</set>
+            <set name="gender">Female</set>
+        </setters>
+        <sheet>
+            <description>Goddess of Warriors, War and Justice</description>
+        </sheet>
+    </element>
+</elements>

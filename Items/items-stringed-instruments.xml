@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="Violin" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_VIOLIN">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the violin, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">45</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLIN</set>
+        </setters>
+    </element>
+
+    <element name="Cello" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_CELLO">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the cello, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">50</set>
+            <set name="weight" lb="20">20 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_CELLO</set>
+        </setters>
+    </element>
+
+    <element name="Double Bass" type="item" source="Nautilus Office" id="ID_NO_INSTRUMENT_DOUBLE_BASS">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the double bass, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">55</set>
+            <set name="weight" lb="25">25 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_DOUBLE_BASS</set>
+        </setters>
+    </element>
+
+    <element name="Fiddle" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_FIDDLE">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the fiddle, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">40</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_FIDDLE</set>
+        </setters>
+    </element>
+
+    <element name="Viola" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_VIOLA">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the viola, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">45</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLA</set>
+        </setters>
+    </element>
+
+    <element name="Erhu" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_ERHU">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the erhu, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">50</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_ERHU</set>
+        </setters>
+    </element>
+
+    <element name="Harp" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_HARP">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the harp, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">60</set>
+            <set name="weight" lb="30">30 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HARP</set>
+        </setters>
+    </element>
+
+    <element name="Hurdy Gurdy" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_HURDY_GURDY">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the hurdy gurdy, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">45</set>
+            <set name="weight" lb="5">5 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HURDY_GURDY</set>
+        </setters>
+    </element>
+
+    <element name="Psaltery" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_PSALTERY">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the psaltery, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">20</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_PSALTERY</set>
+        </setters>
+    </element>
+
+    <element name="Qanun" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_QANUN">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the qanun, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">10</set>
+            <set name="weight" lb="4">4 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_QANUN</set>
+        </setters>
+    </element>
+
+    <element name="Guitar" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_GUITAR">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the guitar, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">10</set>
+            <set name="weight" lb="5">5 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_GUITAR</set>
+        </setters>
+    </element>
+
+    <element name="Banjo" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_BANJO">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the guitar, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">10</set>
+            <set name="weight" lb="5">5 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BANJO</set>
+        </setters>
+    </element>
+
+    <element name="Bass" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_BASS">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the bass, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">30</set>
+            <set name="weight" lb="5">5 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BASS</set>
+        </setters>
+    </element>
+
+    <element name="Sitar" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_SITAR">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the sitar, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">50</set>
+            <set name="weight" lb="7">7 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SITAR</set>
+        </setters>
+    </element>
+
+    <element name="Shamisen" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_SHAMISEN">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the shamisen, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">55</set>
+            <set name="weight" lb="5">5 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SHAMISEN</set>
+        </setters>
+    </element>
+
+    <element name="Ukulele" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_UKULELE">
+        <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
+        <description>
+        <p>if you have proficiency with the ukulele, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus</p>
+        </description>
+        <setters>
+            <set name="category">Musical Instruments</set>
+            <set name="cost" currency="gp">10</set>
+            <set name="weight" lb="2">2 lbs.</set>
+            <set name="slot">onehand</set>
+            <set name="type">Tool</set>
+            <set name="proficiency">ID_NO_PROFICIENCY_TOOL_PROFICIENCY_UKULELE</set>
+        </setters>
+    </element>
+
+    <element name="Tool Proficiency (Violin)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLIN">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>A sophisticated instrument, requiring years of perfecting. Popular amongst those willing to learn, being one of the newer instruments to the world of Vestus.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Cello)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_CELLO">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>Much like the violin, only bigger, allowing the one playing to sit, yet just as rich. It may be a task to find someone who plays it, being one of the newer instruments to the world of Vestus, but somehow, popular amongst halflings.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Double Bass)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_DOUBLE_BASS">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>One of the largest instruments one can play, and intense as no other. Bigger again, it remains a task to find someone who plays it, being one of the newer instruments to the world of Vestus.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Fiddle)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_FIDDLE">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The fast paced sibling of the Violin, a twin even, defined by its seperate personality. Fast and furious, fiddle players are likely easier to find than violin players, often found in busy taverns.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Viol)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOL">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>A pocket sized Cello, with a few more strings to boot. A popular instrument among anyone willing to learn to play it, found much more frequently than others of it's kind in Vestus.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Viola)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_VIOLA">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The ugly duckling of its family, in its own special clef, the Viola is a rare but versatile instrument. Made out of spite by the halflings of Vestus, it can be found if you look in the right places.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Dulcimer)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_DULCIMER">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>A traditional stringed instrument, found commonly among the tieflings of Vestus. It is most enjoyed when played with a companion, and continues to be a popular instrument among the caravans of Khanasi.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Erhu)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_ERHU">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>A delicate, bowed, string instrument, the Erhu is an exotic find, with its popular mysterious sound. Found in the mountains of Knus, the Erhu is popular among the elves and aaracockra.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Harp)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HARP">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>An elegant and not-so-easy to trasnport, the harp is plus sized lyre, or maybe its the other way around? Popular among the elves of Mournese, for its peaceful, quiet nature, and is seen as a declaration of love when played from one elf to another.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Hurdy Gurdy)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_HURDY_GURDY">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>An enigmatic instrument, the hurdy gurdy heralds from the craft of gnomes. A rare find to be sure, you might see one and have to do a double take - no one would blame you.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Lute)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_LUTE">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The lute is another traditional instrument to the lands of Vestus, very popular among tieflings and humans of the lands. Very easy to find, and enjoyed by near all.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Lyre)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_LYRE">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The smaller, much easier to carry, variant of the harp, it is just as popular among the elves of Mournese. Much more common than its bigger sister, the lyre is delicate and complex.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Psaltery)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_PSALTERY">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p></p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Qanun)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_QANUN">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>One of the most influential instruments among the earliest tieflings of Vestus, the Qanun has stood the test of time, and the test of lots, and lots, of sand.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Guitar)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_GUITAR">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>A friendly and frequent instrument, the guitar is popular among the humans of Vestus, easily found in cities of Harsha.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Banjo)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BANJO">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The banjo, the guitar's weird hick from the stick's cousin, has found its footing amongst the underground societies of Kobolds in Vestus.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Bass)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_BASS">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The bass, the guitar's edgier older brother, with a couple less strings and prefers to stay within the range of the bass clef no less. It is also just as popular among the humans of Vestus, often found played alongside the guitar.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Sitar)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SITAR">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>Those on the outskirts of 'traditional' socities often are found with the sitar, popular among the lizardfolk, tieflings, and tabaxi of Vestus for its unique sound and functionality.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Shamisen)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_SHAMISEN">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The shamisen, much like the erhu, is found most often among the mountains of Knus, for its exotic and mysterious sound, and delicate nature.</p>
+		</description>
+	</element>
+
+    <element name="Tool Proficiency (Ukulele)" type="Proficiency" source="Nautilus Office" id="ID_NO_PROFICIENCY_TOOL_PROFICIENCY_UKULELE">
+		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
+		<description>
+			<p>The baby cousin of the guitar, the ukulele is a fun and upbeat instrument, popular among the humans of Vestus, created by the humans of Vestus.</p>
+		</description>
+	</element>
+</elements>

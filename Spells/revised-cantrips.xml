@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+    <element name="Blade Ward" type="Spell" source="Nautilus Office" id="ID_NO_SPELL_BLADE_WARD">
+    <supports>Bard, Sorcerer, Warlock, Wizard</supports>
+    <description>
+      <p>As a reaction to being hit with an attack, you draw an inticate sigil. You force the attacker to make an Intelligence Save equaling to your spell DC. 
+      If the target succeeds, you take damage as normal. If the target fails, you gain resistance to the instance of the attack as long as the damage was bludgeoning, piercing, or slashing. 
+      No matter if the target succeeds or fails, it is immune to this cantrip for the next minute.</p>
+    </description>
+    <setters>
+      <set name="keywords">resistance</set>
+      <set name="level">0</set>
+      <set name="school">Abjuration</set>
+      <set name="time">1 reaction</set>
+      <set name="duration">Instantaneous</set>
+      <set name="range">Self</set>
+      <set name="hasVerbalComponent">true</set>
+      <set name="hasSomaticComponent">true</set>
+      <set name="hasMaterialComponent">false</set>
+      <set name="materialComponent" />
+      <set name="isConcentration">false</set>
+      <set name="isRitual">false</set>
+    </setters>
+  </element>
+
+  <element name="Mending" type="Spell" source="Nautilus Office" id="ID_NO_SPELL_MENDING">
+    <supports>Bard, Cleric, Druid, Sorcerer, Wizard, Artificer</supports>
+    <description>
+      <p>As a reaction to seeing an object being broken or damaged, you can attempt to call on the powers of the weave to compel it to repair itself. As long as the break or tear is no larger than 1 foot in any dimension, you can mend it, leaving no trace of the former damage.
+        Make a Survival Check in accordance to complexy or your knowledge on the object:</p>
+        <table>
+            <thead>
+                <tr><td>DC</td><td>Description</td></tr>
+            </thead>
+                <tr><td>5</td><td>Known object, such as an item of clothing or a broken weapon.</td></tr>
+                <tr><td>10</td><td>Object you cannot see fully (such as a trap or part of the destroyed item)</td></tr>
+                <tr><td>15</td><td>Complex construct that you did not create (such as clockwork mechanism)</td></tr>
+                <tr><td>20</td><td>Object broken by a spell of 3rd level or higher. (You may repeat the attempt 3 times before object crumbles into ash)</td></tr>
+                <tr><td>25</td><td>Magical Object. Should mending repair the object, it only gains half of the magical powers it normally had (DM chooses its new features)</td></tr>
+        </table>
+    </description>
+    <setters>
+      <set name="keywords"></set>
+      <set name="level">0</set>
+      <set name="school">Transmutation</set>
+      <set name="time">1 reaction</set>
+      <set name="duration">Instantaneous</set>
+      <set name="range">5ft</set>
+      <set name="hasVerbalComponent">true</set>
+      <set name="hasSomaticComponent">true</set>
+      <set name="hasMaterialComponent">true</set>
+      <set name="materialComponent">quill</set>
+      <set name="isConcentration">false</set>
+      <set name="isRitual">false</set>
+    </setters>
+  </element>
+
+<element name="Resistance" type="Spell" source="Nautilus Office" id="ID_NO_SPELL_RESISTANCE">
+    <supports>Cleric, Druid, Artificer</supports>
+    <description>
+      <p>You touch one willing creature and forgo your resistance in order to protect it. For the next hour, the caster loses their chosen resistance, but the target gains it. The caster can end the spell as a free action and both of the targets return to normal.</p>
+    </description>
+    <setters>
+      <set name="keywords"></set>
+      <set name="level">0</set>
+      <set name="school">Abjuration</set>
+      <set name="time">1 action</set>
+      <set name="duration">Concentration, up to 1 hour</set>
+      <set name="range">Touch</set>
+      <set name="target">One willing creature</set>
+      <set name="hasVerbalComponent">true</set>
+      <set name="hasSomaticComponent">true</set>
+      <set name="hasMaterialComponent">true</set>
+      <set name="materialComponent">a droplet of blood from the caster</set>
+      <set name="isConcentration">true</set>
+      <set name="isRitual">false</set>
+    </setters>
+  </element>
+
+   <element name="True Strike" type="Spell" source="Nautilus Office" id="ID_NO_SPELL_TRUE_STRIKE">
+    <supports>Bard, Sorcerer, Warlock, Wizard</supports>
+    <description>
+        <p>You point at a target which has at least one condition in 30 ft. range. You mark that creature as the target of your wrath. The next attack you make that damages the target gains additional 1d8 psychic damage. If that creature harmed an ally with 10 ft. of you, your attacks gain advantage.
+        After you target a creature with this cantrip, its immune to this effect until you finish a long rest.</p>
+        <p class="indent">This spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>
+    </description>
+    <setters>
+      <set name="keywords"></set>
+      <set name="level">0</set>
+      <set name="school">Divination</set>
+      <set name="time">1 bonus action</set>
+      <set name="duration">Instantaneous</set>
+      <set name="range">30 feet</set>
+      <set name="hasVerbalComponent">false</set>
+      <set name="hasSomaticComponent">true</set>
+      <set name="hasMaterialComponent">false</set>
+      <set name="materialComponent" />
+      <set name="isConcentration">true</set>
+      <set name="isRitual">false</set>
+    </setters>
+  </element>
+
+  <element name="Vicious Mockery" type="Spell" source="Player’s Handbook" id="ID_PHB_SPELL_VICIOUS_MOCKERY">
+    <supports>Bard</supports>
+    <description>
+    <p>You mock the creature for its mistakes. Upon seeing a creature fail a saving throw, ability check or an attack roll, you can insult it.
+    If the target can hear you (though it need not understand you), it must succeed on a Wisdom saving throw or take 1d6 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.</p>
+    <p class="indent">This spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).</p>    
+    </description>
+    <setters>
+      <set name="keywords">psychic</set>
+      <set name="level">0</set>
+      <set name="school">Enchantment</set>
+      <set name="time">1 reaction</set>
+      <set name="duration">Instantaneous</set>
+      <set name="range">60 feet</set>
+      <set name="hasVerbalComponent">true</set>
+      <set name="hasSomaticComponent">false</set>
+      <set name="hasMaterialComponent">false</set>
+      <set name="materialComponent" />
+      <set name="isConcentration">false</set>
+      <set name="isRitual">false</set>
+    </setters>
+  </element>
+</elements>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Ancient Harpy" type="Race" source="Nautilus Office" id="ID_NO_RACE_ANCIENT_HARPY">
+        <description>
+            <p>Brought upon through a desperate attempt to save themselves from death, the harpies escaped from another world. Very little about them is known, and unlike their wild counterparts, retain their sense of self and do not dwell into mindless hunger.</p>
+            <p><b>Consult your dm before playing this race, as they are a limited race.</b></p>
+            <h4>ANCIENT HARPY FEATURES</h4>
+            <p></p>
+            <p class="indent"><b><i>Ability Score Increase.</i></b>Your Dexterity score increases by 2 and your Charisma score increases by 1.</p>
+            <p class="indent"><b><i>Size.</i></b>Your size is Medium.</p>
+            <p class="indent"><b><i>Speed.</i></b>Your base walking speed is 25 feet.</p>
+            <p class="indent"><b><i>Flight.</i></b>You have a flying speed of 50 feet. You can't use your flying speed while you are wearing heavy armour.</p>
+            <p class="indent"><b><i>Natural Instincts.</i></b>You have advantage against being charmed and you are profficient in one charisma skill of your choice.</p>
+            <p class="indent"><b><i>Harpy Song.</i></b>You gain advantage on all performance checks using your voice. Additionally, once per long rest you may sing a unique harpy song. Everyone within 60 ft. of you must succeed a (8 + PROF + CHA) wisdom saving throw or become more willing to talk to you and may trust your words at face value. The effect lasts for 1 minute. Afterwards, the creature knows that you have charmed it.</p>
+            <p class="indent"><b><i>Innate Fear.</i></b>Whenever you suffer the frightened condition, you must perform a DC 13 Wisdom saving throw. On a failure, your form changes to the one of your respective bird. You remain in this form until you succeed on the saving throw or someone elevates the frightened condition from you.</p>
+            <p class="indent"><b><i>Shapeshift.</i></b>You may use your action to shapeshift into your bird form. You stats are replaced by the new form. You can use this ability up to your constitution modifier. It resets on a long rest.</p>
+            <p class="indent"><b><i>Languages.</i></b>You can speak, read, and write Common and Auren.</p>
+        </description>
+
+        <rules>
+            <grant type="Size" id="ID_SIZE_MEDIUM"/>
+            <stat name="Innate Speed" value="25" bonus="base"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_NATURAL_INSTINCTS"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_HARPY_SONG"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT HARPY_INNATE_FEAR"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_SHAPESHIFT"/>
+            <grant type="Language" id="ID_LANGUAGE_COMMON"/>
+            <grant type="Language" id="ID_MM_LANGUAGE_AURAN"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_SUBRACE"/>
+        </rules>
+    </element>
+
+    <element name="Flight" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_FLIGHT">
+		<description>
+			<p>Because of your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor.</p>
+		</description>
+		<sheet>
+			<description>Because of your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor.</description>
+		</sheet>
+		<rules>
+			<stat name="speed:fly" value="50" bonus="base" equipped="![armor:medium],![armor:heavy]"/>
+		</rules>
+	</element>
+
+    <element name="Natural Instincts" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_NATURAL_INSTINCTS">
+        <description>
+            <p>Created by the god Taina to resist mind altering affects during the war, you have advantage against being charmed and you are profficient in one charisma skill of your choice.</p>
+        </description>
+        <sheet>
+            <description>Created by the god Taina to resist mind altering affects during the war, you have advantage against being charmed and you are profficient in one charisma skill of your choice.</description>
+        </sheet>
+        <rules>
+            <select type="Proficiency" name="Charisma Skill (Ancient Harpy)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="1"/>
+        </rules>
+    </element>
+
+    <element name="Harpy Song" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_HARPY_SONG">
+        <description>
+            <p>In an attempt by the gods to avoid groups of Ancient Harpies from falling into conflict, you gain advantage on all performance checks using your voice. Additionally, once per long rest you may sing a unique harpy song. Everyone within 60 ft. of you must succeed a (8 + PROF + CHA) wisdom saving throw or become more willing to talk to you and may trust your words at face value. The effect lasts for 1 minute. Afterwards, the creature knows that you have charmed it.</p>
+        </description>
+        <sheet>
+            <description>In an attempt by the gods to avoid groups of Ancient Harpies from falling into conflict, you gain advantage on all performance checks using your voice. Additionally, once per long rest you may sing a unique harpy song. Everyone within 60 ft. of you must succeed a (8 + PROF + CHA) wisdom saving throw or become more willing to talk to you and may trust your words at face value. The effect lasts for 1 minute. Afterwards, the creature knows that you have charmed it.</description>
+        </sheet>
+    </element>
+
+    <element name="Innate Fear" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT HARPY_INNATE_FEAR">
+        <description>
+            <p>As a side effect of being created for war, sometimes you wish to return to your original state. Whenever you suffer the frightened condition, you must perform a DC 13 Wisdom saving throw. On a failure, your form changes to the one of your respective bird. You remain in this form until you succeed on the saving throw or someone elevates the frightened condition from you.</p>
+        </description>
+        <sheet>
+            <description>As a side effect of being created for war, sometimes you are scared into your original state. Whenever you suffer the frightened condition, you must perform a DC 13 Wisdom saving throw. On a failure, your form changes to the one of your respective bird. You remain in this form until you succeed on the saving throw or someone elevates the frightened condition from you.</description>
+        </sheet>
+    </element>
+
+    <element name="Shapeshift" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_SHAPESHIFT">
+        <description>
+            <p>Calling upon your primal heritage, you are able to become what you once were. You may use your action to shapeshift into your bird form. You stats are replaced by the new form. You can use this ability up to your constitution modifier. It resets on a long rest.</p>
+        </description>
+        <sheet usage="{{Shapeshift:count}}/Long Rest" action="Action">
+            <description>Calling upon your primal heritage, you are able to become what you once were. You may use your action to shapeshift into your bird form. You stats are replaced by the new form. You can use this ability up to your constitution modifier. It resets on a long rest.</description>
+        </sheet>
+        <rules>
+			<stat name="Shapeshift:count" value="constitution:modifier"/>
+		</rules>
+    </element>
+
+    <element name="Ancient Harpy Subrace" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_SUBRACE">
+		<description>
+			<p>Ancient harpies come in several variants, much like birds do. Depending on the species of harpy you are, you will have different skills.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Sub Race" name="Ancient Harpy Subrace" supports="Ancient Harpy" />
+		</rules>
+	</element>
+
+    <element name="Corvid" type="Sub Race" source="Nautilus Office" id="ID_NO_SUB_RACE_CORVID">
+        <supports>Ancient Harpy</supports>
+		<description>
+			<p>Commanding and enduring, corvids are known for being the leaders of the flock.</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Dexterity score increases by 2, and your Charisma by 1.</p>
+			<p class="indent"><strong><em>Leadership.</em></strong> You gain advantage on intimidation and persuasion checks related to other harpies. Additionally, as a reaction to an attack roll made against your ally, you may roll a d6 and add the number to their AC for that attack. However, for the next turn your own AC decreases by the amount rolled.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2"/>
+            <stat name="charisma" value="1"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_FLIGHT"/>
+		</rules>
+	</element> 
+
+    <element name="Parrot" type="Sub Race" source="Nautilus Office" id="ID_NO_SUB_RACE_PARROT">
+        <supports>Ancient Harpy</supports>
+		<description>
+			<p>The social souls that thrive in crowds, parrots are known for their skill to seemlessly blend into the ranks of other races.</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Charisma score increases by 2, and your Wisdom by 1.</p>
+			<p class="indent"><strong><em>Mimic.</em></strong> You may expend a use of your shapechange ability to assume the look of your true humanoid form or the plummage of another sub species of harpy as long as you have access to a part that belonged to them e.g. feathers, blood, limbs.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <stat name="charisma" value="2"/>
+            <stat name="wisdom" value="1"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_FLIGHT"/>
+		</rules>
+	</element> 
+
+    <element name="Raptor" type="Sub Race" source="Nautilus Office" id="ID_NO_SUB_RACE_RAPTOR">
+        <supports>Ancient Harpy</supports>
+		<description>
+			<p>The fighters and defenders of the flock, raptor are willing to lay down their own lives (or others) to defend their goal</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Dexterity score increases by 2, and your Strength by 1.</p>
+			<p class="indent"><strong><em>Ambusher.</em></strong>During the first round of combat, you deal extra damage equal to your level with weapon attacks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <stat name="dexterity" value="2"/>
+            <stat name="strength" value="1"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_FLIGHT"/>
+		</rules>
+	</element> 
+
+    <element name="Songbird" type="Sub Race" source="Nautilus Office" id="ID_NO_SUB_RACE_SONGBIRD">
+        <supports>Ancient Harpy</supports>
+		<description>
+			<p>The carefree and nurturing of the ancient harpies, songbirds are the common birds that sow high and feel deep.</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Charisma score increases by 2, and your Intelligence by 1.</p>
+			<p class="indent"><strong><em>Song of the Cheerful.</em></strong>Thrice per long rest, as a bonus action you may cast the spell 'bless' without a spell slot. The number of targets is equal to your proficiency bonus.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <stat name="charisma" value="2"/>
+            <stat name="intelligence" value="1"/>
+            <grant type="Racial Trait" id="ID_NO_RACIAL_TRAIT_ANCIENT_HARPY_FLIGHT"/>
+		</rules>
+	</element> 
+
+    <element name="Ratite" type="Sub Race" source="Nautilus Office" id="ID_NO_SUB_RACE_RATITE">
+        <supports>Ancient Harpy</supports>
+		<description>
+			<p>The sturdy and powerful of the ancient harpies, ratites are flightless but mobile and incredibly driven.</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Strength score increases by 2, and your Constitution by 1.</p>
+			<p class="indent"><strong><em>Gotta Go.</em></strong>You forgo your ability to fly, but gain an equal ability to either swim, run, or climb. Additionally, you may dash as a bonus action a number of times up to your proficiency bonus.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <stat name="strength" value="2"/>
+            <stat name="constitution" value="1"/>
+		</rules>
+	</element> 
+</elements>

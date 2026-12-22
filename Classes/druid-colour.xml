@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Circle of Colour" type="Archetype" source="Nautilus Office" id="ID_NO_CIRCLE_OF_COLOUR">
+        <supports>Druid Circle</supports>
+        <description>
+            <p>The circle of colours is an integral circle of Etheria, with these these masters of the wilds understanding and using the power of dyes. This circle seeks to not only protect the flora and fauna of Etheria, but to also spread its beauty to both the material plane, and beyond.</p>
+            <p class="indent">Many druids of this circle heavily decorate their clothes in colourful dyes, even painting their hair and drawing intriciate runes on their skin to better represent their connection to Etheria.</p>
+            <div element="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_TOOLS_OF_THE_TRADE"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_GRAND_PAINTER"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PAINTED_BEAST"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_DEFENSIVE_HUE"/>
+            <div element="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PURE_COLOUR"/>
+        </description>
+        <rules>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_TOOLS_OF_THE_TRADE" level="2"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_GRAND_PAINTER" level="2"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PAINTED_BEAST" level="6"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_DEFENSIVE_HUE" level="10"/>
+            <grant type="Archetype Feature" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PURE_COLOUR" level="14"/>
+        </rules>
+    </element>
+
+    <element name="Tools of the Trade" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_TOOLS_OF_THE_TRADE">
+        <description>
+            <p>At 2nd level, you have created a palette of colours that you have brought from Etheria. The palette is a tiny object and can serve as a spellcasting focus for your druid spells.</p>
+            <p class="indent">While holding this palette, you gain proficiency in one tool of your choice. Choose either caligrapher's tools, painter's tools or weaver's tools.</p>
+            <p class="indent">If you lose your palette, you may perform a 1-hour ceremony to magically create a replacement. This ceremony can be performed during a short or long rest, and it destroys the previous palette.</p>
+            <p class="indent">You start with two colours. You gain another at level 5, 8, 11 and 14.</p>
+            <p class="indent">Each time you level up, you can switch colours, so long as you know them.</p>
+            <h5 class="caption">Colour Chart</h5>
+            <table>
+                <thead>
+                    <tr><td>Name</td><td>Colour</td><td>Element</td><td>Damage</td></tr>
+                </thead>
+                <tr><td>Firebloom</td><td>Red</td><td>Fire</td><td>Fire</td></tr>
+                <tr><td>Coralspine</td><td>Blue</td><td>Water</td><td>Cold</td></tr>
+                <tr><td>Zephyrkiss</td><td>White</td><td>Air</td><td>Thunder</td></tr>
+                <tr><td>Rootroot</td><td>Green</td><td>Earth</td><td>Bludgeoning</td></tr>
+                <tr><td>Obsidianrose</td><td>Purple</td><td>Fire-Water</td><td>Slashing</td></tr>
+                <tr><td>Smokybubble</td><td>Grey</td><td>Fire-Air</td><td>Poison</td></tr>
+                <tr><td>Sootroot</td><td>Orange</td><td>Fire-Earth</td><td>Piercing</td></tr>
+                <tr><td>Minderaldrop</td><td>Yellow</td><td>Air-Earth</td><td>Lighting</td></tr>
+                <tr><td>Lightlily</td><td>Light Blue</td><td>Air-Water</td><td>Radiant</td></tr>
+                <tr><td>Pondscond</td><td>Mint</td><td>Earth-Water</td><td>Acid</td></tr>
+                <tr><td>Schoria</td><td>Black</td><td>Decomposition</td><td>Necrotic</td></tr>
+                <tr><td>Finoashia</td><td>Pink</td><td>Energy</td><td>Psychic</td></tr>
+            </table>
+        </description>
+        <sheet>
+            <description>
+                <p>You have created a palette from Etheria. It is a tiny object and can serve as a spellcasting focus for your druid spells. If lost, you may perform a 1-hour ceremony to magically create a reaplcement. This ceremony can be performed during a short or long rest, and it destroys the previous map.</p>
+            </description>
+        </sheet>
+        <rules>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="2"/>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="2"/>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="5"/>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="8"/>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="11"/>
+            <select type="Archetype Feature" name="Tools of the Trade" supports="Tools of the Trade" level="14"/>
+        </rules>
+    </element>
+
+    <element name="Grand Painter" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_GRAND_PAINTER">
+        <description>
+            <p>At 2nd level, you gain the ability to harness the power of the colours of Etheria in order to alter your magic. You can use your knowledge of Etherian colours to alter the state of your spells, changing your magic's colour.</p>
+            <p class="indent">As a free action when casting a spell or taking an attack action, you can change the full damage type of the effect to suit a colour of your choice that you have access to. The damage dealt by these colours ignores resistance, but not immunity</p>
+            <p class="indent">You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.</p>
+        </description>
+    </element>
+
+    <element name="Painted Beast" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PAINTED_BEAST">
+        <description>
+            <p>At 6th level, you learn how to leave your humanoid form and purely assume the form of a colourful beast. If you use your wild shape to turn into a beast, you can choose two colours you have on your palette.</p>
+            <p class="indent">While you are in your beast form, you gain resistance to the damage types associated with these colours</p>
+        </description>
+    </element>
+
+    <element name="Defensive Hue" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_DEFENSIVE_HUE">
+        <description>
+            <p>At 10th level, you learn to protect yourself with colours, instead of harming your enemies. As a reaction to taking damage from a colour you have access to, you can expend one use of your Grand Painter to instead gain resistance to it for that instance of damage.</p>
+        </description>
+    </element>
+
+    <element name="Pure Colour" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_CIRCLE_OF_COLOUR_PURE_COLOUR">
+        <description>
+            <p>At 14th level, you gain access to the tools that the Great Twilight, Mistress of Colour, used to create the realm of Etheria.</p>
+            <p class="indent">As a reaction to seeing a creature within 120ft. take damage of a colour type you have access to, you can expend one of your Grand Painter charges to instead grant a creature resistance to it for that instance of damage.</p>
+        </description>
+    </element>
+
+    <!--Colour Chart Colours-->
+    <element name="Tools of the Trade (Firebloom)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_FIREBLOOM">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The firebloom is the berry stage of an Etherian flower found most commonly found in deserts. It is often used to create red dyes, and can be brewed into potions with its fire elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A red Etherian berry native to deserts. It possesses fire elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Coralspine)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_CORALSPINE">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The coralspine is a type of Etherian barnacle most commonly found amongst ancient, established coral reefs. It is often used to create blue dyes, and can be brewed into potions with its water (cold) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A blue barnacle native to established coral reefs. It possesses water (cold) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Zephyrkiss)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_ZEPHYRKISS">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The zephyrkiss is a round fruit produced by an Etherian flower native to clouds, most often found on mountains as clouds pass over them. It is often used to create white dyes, and can be brewed into potions with its air (thunder) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A white fruit native to clouds and mountains. It possesses air (thunder) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Rootroot)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_ROOTROOT">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The rootroot is an Etherian root vegetable most commonly found under ancient trees within forests environments. It is often used to create green dyes, and can be brewed into potions with its earth (bludgeoning) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A green root vegetable native to ancient forests. It possesses earth (bludgeoning) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Obsidianrose)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_OBSIDIANROSE">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The obsidianrose is an Etherian flower, found blooming in volcanic areas where lava meets water. The petals are often used to create purple dyes, and can be brewed into potions with its fire-water (slashing) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A purple flower native to volcanic terrain. It possesses fire-water (slashing) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Smokybubble)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_SMOKYBUBBLE">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The smokybubble is a semi transparent Etherian berry native to geothermal springs and brought to the surface by geysers. It is often used to create grey dyes, and can be brewed into potions with its fire-air (poison) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A grey berry native to geothermal springs and geysers. It possesses fire-air (poison) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Sootroot)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_SOOTROOT">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The sootroot is the scorched form of the Etherian root vegetable rootroot, found in the aftermath of forest fires. It is often used to create orange dyes, and can be brewed into potions with its fire-earth (piercing) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>An orange root vegetable found in the aftermath of forest fires. It possesses fire-earth (piercing) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Mineraldrop)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_MINERALDROP">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The mineraldrop is an Etherian fungus found radiating light in deep caves where arcane energy is strongest. It is often used to create yellow dyes, and can be brewed into potions with its air-earth (lightning) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A yellow fungus found in caves ripe with arcane energy. It possesses air-earth (lightning) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Lightlily)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_LIGHTLILY">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The lightlily is an Etherian flower that blooms exclusively under the new moon, in which it sheds the light it has absorbed while not in bloom. It is often used to create light blue dyes, and can be brewed into potions with its air-water (radiant) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A light blue flower found in lakes under the new moon. It possesses air-water (radiant) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Pondscond)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_PONDSCOND">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The pondscond is an Etherian semi-aquatic berry found in swamps that tangles living creatures in its fronds to gain nutrients. It is often used to create mint green dyes, and can be brewed into potions with its earth-water (acid) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A mint green semi-aquatic berry found in swamps. It possesses earth-water (acid) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Schoria)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_SCHORIA">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The schoria is an Etherian thornbush that unpredictably fruits only once in its lifespan, producing tiny, ashy, bone hard berries, found most often in abandoned settlements. It is often used to create black dyes, and can be brewed into potions with its decomposition (necrotic) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A black thornbush berry found in abandoned settlements. It possesses decomposition (necrotic) elemental properties.</p>
+        </sheet>
+    </element>
+
+    <element name="Tools of the Trade (Finoashia)" type="Archetype Feature" source="Nautilus Office" id="ID_NO_ARCHETYPE_FEATURE_TOOLS_OF_THE_TRADE_FINOASHIA">
+        <supports>Tools of the Trade</supports>
+        <description>
+            <p>The finoashia is a parasitic Etherian plant that disguises itself as any other ordinary or otherwise fruit or vegetable, with unpredictable effects when consumed, only identifiable by its colour, and found around large corpses. It is often used to creat pink dyes, and can be brewed into potions with its potent energy (psychic) elemental properties.</p>
+        </description>
+        <sheet>
+            <p>A pink parasitic plant found around large corpses. It possesses potent energy (psychic) elemental properties.</p>
+        </sheet>
+    </element>
+</elements>
