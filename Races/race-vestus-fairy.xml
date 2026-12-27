@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Vestus Fairy" type="Race" source="Nautilus Office" id="ID_NO_RACE_FAIRY">
+        <description> 
+            <h4>VESTUS FAIRY FEATURES</h4>
+            <p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score by 1 and another different ability score by 2, or increase three different ability scores by 1.</p>
+            <p class="indent"><b><i>Lifespan.</i></b> Vestus Fairies have a life span of about a century.</p>
+            <p class="indent"><b><i>Creature Type.</i></b> You are a Fey. Unless you are in the feywilds, you also have the Humanoid tag.</p>
+            <p class="indent"><b><i>Speed.</i></b> You have a walking speed of 30 feet.</p>
+            <p class="indent"><b><i>Size.</i></b> You are size medium.</p>
+            <p class="indent"><b><i>Fairy Magic.</i></b> You know the druid cantrip. Starting at 3rd level, you can cast the faerie fire spell with this trait. Starting at 5th level, you can also cast Enlarge/Reduce with this trait. Once you cast Faerie Fire or Enlarge/Reduce with this trait, you can't cast that spell with it again until you finish a long rest. You can also cast either of those spells using any spell slots you have of the appropriate level. Intelligence, Wisdom or Charisma is your spellcasting ability for these spells when you cast them with this trait (choose when you select this race).</p>
+            <p class="indent"><b><i>Fairy Flight.</i></b> Because of your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you are wearing medium or heavy armour.</p>
+            <p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Sylvan.</p>
+            <p class="indent"><b><i>Fairy Court.</i></b> You belong to one of the two courts. Choose one court and choose a Fey Lord that holds your true name.</p>
+            <h4>WINTER COURT</h4>
+            <p>You have resistance to cold damage.</p>           
+            <table>
+                <thead>
+                    <tr><td>Who knows your name</td><td>Jest</td></tr>
+                </thead>
+                    <tr><td>Titania</td><td>If you see a person without a home, you must welcome them.</td></tr>
+                    <tr><td>Sirin</td><td>If you accept a task, you must complete it.</td></tr>
+                    <tr><td>Aurora</td><td>If you see a sad soul, you must cheer them up.</td></tr>
+                    <tr><td>Morgana</td><td>If you see a lost soul, you must take them in.</td></tr>
+                    <tr><td>King of Puppets</td><td>If you must tell the truth, make it sweet.</td></tr>
+            </table>
+            <h4>SUMMER COURT</h4>
+            <p>You have resistance to fire damage.</p>           
+            <table>
+                <thead>
+                    <tr><td>Who knows your name</td><td>Jest</td></tr>
+                </thead>
+                    <tr><td>Oberon</td><td>If you see a person without a master, you must claim them.</td></tr>
+                    <tr><td>Vomkla</td><td>If you see a beast in need, you must assist it.</td></tr>
+                    <tr><td>Niro</td><td>If you see fertile soil, you must water it.</td></tr>
+                    <tr><td>Ting Ting</td><td>If you see a ripe plant, you must reap it.</td></tr>
+                    <tr><td>Wind Song</td><td>If you hear a song, you must sing along.</td></tr>
+            </table>
+        </description>
+
+        <rules>
+            <select type="Ability Score Improvement" name="Ability Score Improvement Option (Vestus Fairy)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+            <grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_HUMANOID"/>
+            <grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_FEY"/>
+            <grant type="Size" id="ID_SIZE_MEDIUM"/>
+            <stat name="innate speed" Value="30" bonus="base"/>
+            <grant name="Racial Trait" id="ID_NO_RACIAL_TRAIT_FAIRY_MAGIC"/>
+            <grant name="Racial Trait" id="ID_NO_RACIAL_TRAIT_FAIRY_FLIGHT"/>
+            <grant name="Racial Trait" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT"/>
+            <grant name="Language" id="ID_LANGUAGE_COMMON"/>
+            <grant type="Language" id="ID_LANGUAGE_SYLVAN"/>
+        </rules>
+    </element>
+
+    <element name="Fairy Magic" type="Racial Trait" source="Nautilus Offce" id="ID_NO_RACIAL_TRAIT_FAIRY_MAGIC">
+		<description>
+			<p>You know the <i>druidcraft</i> cantrip.</p> 
+			<p class="indent">Starting at 3rd level, you can cast the <i>faerie fire</i> spell with this trait. Starting at 5th level, you can also cast the <i>enlarge/reduce</i> spell with this trait. Once you cast the <i>faerie fire</i> or <i>enlarge/reduce</i> with this trait, you can't cast that spell with it again until you finish a long rest. You can also cast either of those spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells when you cast them with this trait (choose when you select this race).</p>
+		</description>
+		<sheet display="false"/>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DRUIDCRAFT"/>
+			<grant type="Spell" id="ID_PHB_SPELL_FAERIE_FIRE" level="3"/>
+			<grant type="Spell" id="ID_PHB_SPELL_ENLARGE_REDUCE" level="5"/>
+			<select type="Racial Trait" name="Spellcasting Ability (Fairy Magic)" supports="ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_INTELLIGENCE|ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_WISDOM|ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_CHARISMA"/>
+		</rules>
+	</element>
+    <element name="Intelligence" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your spellcasting ability for these spells is Intelligence.</p>
+		</description>
+		<sheet alt="Fairy Magic">
+			<description>You know the druidcraft cantrip. &#13;
+			Your spellcasting ability for this spell is Intelligence.</description>
+			<description level="3">You know the druidcraft cantrip, and you can cast the faerie fire spell once per long rest. You can also cast this spell using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Intelligence.</description>
+			<description level="5">You know the druidcraft cantrip, and you can cast the faerie fire and enlarge/reduce spells once per long rest. You can also cast either of those spells using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Intelligence.</description>
+		</sheet>
+	</element>
+	<element name="Wisdom" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your spellcasting ability for these spells is Wisdom.</p>
+		</description>
+		<sheet alt="Fairy Magic">
+			<description>You know the druidcraft cantrip. &#13;
+			Your spellcasting ability for this spell is Wisdom.</description>
+			<description level="3">You know the druidcraft cantrip, and you can cast the faerie fire spell once per long rest. You can also cast this spell using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Wisdom.</description>
+			<description level="5">You know the druidcraft cantrip, and you can cast the faerie fire and enlarge/reduce spells once per long rest. You can also cast either of those spells using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Wisdom.</description>
+		</sheet>
+	</element>
+	<element name="Charisma" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_FAIRY_MAGIC_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your spellcasting ability for these spells is Charisma.</p>
+		</description>
+		<sheet alt="Fairy Magic">
+			<description>You know the druidcraft cantrip. &#13;
+			Your spellcasting ability for this spell is Charisma.</description>
+			<description level="3">You know the druidcraft cantrip, and you can cast the faerie fire spell once per long rest. You can also cast this spell using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Charisma.</description>
+			<description level="5">You know the druidcraft cantrip, and you can cast the faerie fire and enlarge/reduce spells once per long rest. You can also cast either of those spells using any spell slots you have of the appropriate level. &#13;
+			Your spellcasting ability for these spells is Charisma.</description>
+		</sheet>
+	</element>
+
+    <element name="Fairy Flight" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_FLIGHT">
+        <description>
+			<p>You have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor.</p>
+		</description>
+		<sheet>
+			<description>You have a flying speed of {{innate speed}} feet. You can't use this flying speed if you're wearing medium or heavy armor.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" equipped="![armor:medium],![armor:heavy]"/>
+		</rules>
+	</element>
+
+    <element name="Fairy Court" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT">
+        <description>
+        <p>You belong to one of the two courts. Choose one court and choose a Fey Lord that holds your true name.</p>
+            <h4>WINTER COURT</h4>
+            <p>You have resistance to cold damage.</p>           
+            <table>
+                <thead>
+                    <tr><td>Who knows your name</td><td>Jest</td></tr>
+                </thead>
+                    <tr><td>Titania</td><td>If you see a person without a house, you must welcome them.</td></tr>
+                    <tr><td>Sirin</td><td>If you accept a task, you must complete it.</td></tr>
+                    <tr><td>Aurora</td><td>If you see a sad soul, you must cheer them up.</td></tr>
+                    <tr><td>Morgana</td><td>If you see a lost soul, you must take them in.</td></tr>
+                    <tr><td>King of Puppets</td><td>If you must tell the truth, make it sweet.</td></tr>
+            </table>
+            <h4>SUMMER COURT</h4>
+            <p>You have resistance to fire damage.</p>           
+            <table>
+                <thead>
+                    <tr><td>Who knows your name</td><td>Jest</td></tr>
+                </thead>
+                    <tr><td>Oberon</td><td>If you see a person without a master, you must claim them.</td></tr>
+                    <tr><td>Vomkla</td><td>If you see a beast in need, you must assist it.</td></tr>
+                    <tr><td>Niro</td><td>If you see fertile soil, you must water it.</td></tr>
+                    <tr><td>Ting Ting</td><td>If you see a ripe plant, you must reap it.</td></tr>
+                    <tr><td>Wind Song</td><td>If you hear a song, you must sing along.</td></tr>
+            </table>
+        </description>
+        <rules>
+            <select type="Racial Trait" name="Fairy Court" supports="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_TITANIA|ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_SIRIN|ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_AURORA|ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_MORGANA|ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_KING_OF_PUPPETS|ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_OBERON|ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_VOMKLA|ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_NIRO|ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_TING_TING|ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_WIND_SONG"/>
+        </rules>
+    </element>
+    
+    <!--Fairy Courts-->
+    <element name="Titania (Winter)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_TITANIA">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Winter Court under Titania, the queen of all fey, leader of the Winter Court.</p>
+            <p class="indent">You are resistant to cold damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a person without a home, you must welcome them.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Winter Court under Titania, the queen of all fey, leader of the Winter Court.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD"/>
+        </rules>
+    </element>
+
+    <element name="Sirin (Winter)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_SIRIN">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Winter Court under Sirin, advisor to Titania, record keeper of the feywilds, and overseer of snowy late autumn.</p>
+            <p class="indent">You are resistant to cold damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you accept a task, you must complete it.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Winter Court under Sirin, advisor to Titania, record keeper of the feywilds, and overseer of late autumn.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD"/>
+        </rules>
+    </element>
+
+    <element name="Aurora (Winter)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_AURORA">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Winter Court under Aurora, observer and decipherer of the stars, and overseer of early winter.</p>
+            <p class="indent">You are resistant to cold damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a sad soul, you must cheer them up.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Winter Court under Aurora, observer and decipherer of the stars, and overseer of early winter.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD"/>
+        </rules>
+    </element>
+
+    <element name="Morgana (Winter)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_MORGANA">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Winter Court under Morgana, a dryad who looks over all plants buried in the snow of winter, and overseer of late winter.</p>
+            <p class="indent">You are resistant to cold damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a lost soul, you must take them in.</p>
+        </description>
+        <sheet>
+            <p>>You belong to the Winter Court under Morgana, a dryad who looks over all plants buried in the snow of winter, and overseer of late winter.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD"/>
+        </rules>
+    </element>
+
+    <element name="King of Puppets (Winter)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_WINTER_KING_OF_PUPPETS">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Winter Court under the King of Puppets, a strange fey that favours deceivers while hiding their visage behing countless puppets, as well as the overseer of early spring.</p>
+            <p class="indent">You are resistant to cold damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you must tell the truth, make it sweet.</p>
+        </description>
+        <sheet>
+            <p>>You belong to the Winter Court under the King of Puppets, a strange fey that favours deceivers while hiding their visage behing countless puppets, as well as the overseer of early spring.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD"/>
+        </rules>
+    </element>
+
+    <element name="Oberon (Summer)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_OBERON">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Summer Court under Oberon, the king of all fey, leader of the Summer Court.</p>
+            <p class="indent">You are resistant to fire damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a person without a master, you must claim them.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Summer Court under Oberon, the king of all fey, leader of the Summer Court.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+        </rules>
+    </element>
+
+    <element name="Vomkla (Summer)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_VOMKLA">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Summer Court under Vomkla, a centaur representing the brutal rage of nature and animals, overseer of late spring.</p>
+            <p class="indent">You are resistant to fire damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a beast in need, you must assist it.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Summer Court under Vomkla, a centaur representing the brutal rage of nature and animals, overseer of late spring.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+        </rules>
+    </element>
+
+    <element name="Niro (Summer)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_NIRO">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Summer Court under Niro, the fey patron of decay and rot, overseer of late autumn before snowfall.</p>
+            <p class="indent">You are resistant to fire damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see fertile soil, you must water it.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Summer Court under Niro, the fey patron of decay and rot, overseer of late autumn before snowfall.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+        </rules>
+    </element>
+
+    <element name="Ting Ting (Summer)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_TING_TING">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Summer Court under Ting Ting, the pumpkin headed king of the harvest, overseer of early autumn.</p>
+            <p class="indent">You are resistant to fire damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you see a ripe plant, you must reap it.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Summer Court under Ting Ting, the pumpkin headed king of the harvest, overseer of early autumn.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+        </rules>
+    </element>
+
+    <element name="Wind Song (Summer)" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_COURT_SUMMER_WIND_SONG">
+        <supports>Fairy Court</supports>
+        <description>
+            <p>You belong to the Summer Court under Wind Song, the partly elemental granter of wishes carried by the breeze and winds, overseer of early summer.</p>
+            <p class="indent">You are resistant to fire damage.</p>
+            <p class="indent">As a fey, you are beholden to fey rules. If you hear a song, you must sing along.</p>
+        </description>
+        <sheet>
+            <p>You belong to the Summer Court under Wind Song, the partly elemental granter of wishes carried by the breeze and winds, overseer of early summer.</p>
+        </sheet>
+        <rules>
+            <grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE"/>
+        </rules>
+    </element>
+</elements>
