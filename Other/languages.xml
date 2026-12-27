@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Sign Language" type="Language" source="Nautilus Office" id="ID_NO_LANGUAGE_SIGN_LANGUAGE">
+	<description>
+		<p>A non-verbal language focusing on visual-manual modality, it is conveyed by primarily hand, arm and finger movements.</p>
+	</description>
+    </element>
+
+    <element name="Light Signalling" type="Language" source="Nautilus Office" id="ID_NO_LANGUAGE_LIGHT_SIGNALLING">
+    <description>
+        <p>A non-verbal language focusing on the use of light sources being flickered in sequences to communicate.</p>
+    </description>
+    </element>
+</elements>
