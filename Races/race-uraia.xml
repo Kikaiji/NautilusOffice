@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+    <element name="Uraia" type="Race" source="Nautilus Office" id="ID_NO_RACE_URAIA">
+        <description>
+            <h4>DESCRIPTION</h4>
+            <p>Mysterious people of the desert and mesa, living in the hot country of Khanasi. Many historians claim they called these lands their home well before concepts such as 'countries' existed. Common folk know very little of Uraia, for they hide under their robes and masks. However, a lucky few explorers have described them as tall, with copper skin, glowing golden eyes and black hair.</p>
+            <h4>SOCIETY</h4>
+            <p>The Uraia are not prone to conversations, and prefer to stay quiet and observe the happenings of the world from a cautious distance. They are people of tradition and take great pride in their decorated masks, made from bone and clay.</p>
+            <h4>BELIEFS AND RELIGION</h4>
+            <p>The Uraia rarely talk of their gods, however, the Desert's Whisper is the deity they most often follow. Seeing his steps in the sand and wind, the Uraia follow this path and survive in his deserts.</p>
+            <h4>PATH</h4>
+            <p>Upon reaching adulthood, a Uraia embarks on a long journey through the desert in search of their guardian deity - the Desert's Whisper.</p>
+            <h4>URAIA FEATURES</h4>
+            <p class="indent"><b><i>Ability Score Increase.</i></b>Increase your dexterity score by 2, and constitution by 1.</p>
+            <p class="indent"><b><i>Age.</i></b>Uraia claim their adulthood and name around the age of 30, and can live to be 350 years old.</p>
+            <p class="indent"><b><i>Creature Type.</i></b>You are a humanoid.</p>
+            <p class="indent"><b><i>Speed.</i></b>Your walking speed is 30 feet, and you treat difficult terrain in the desert biomes as regular terrain.</p>
+            <p class="indent"><b><i>Darkvision.</i></b>You can see in dim light within 60ft of you as if it were bright light, and in darkness as if it were dim light. You can't discern colour in darkness, only shades of gray.</p>
+            <p class="indent"><b><i>Age Old Ancestry.</i></b>You have advantage on saving throws against being frightened and against spells that would alter your appearance.</p>
+            <p class="indent"><b><i>Wayward People</i></b>You may roll a d10 and add the result to any survival, nature or history check you make. You may do so up to your proficiency bonus, which recharges after a long rest.</p>
+            <p class="indent"><b><i>Languages.</i></b>You can speak, read and write common. You also know sign language, and know how to communicate using light signals over a distance of up to 5 miles.</p>
+        </description>
+
+        <rules>
+            <stat name="Dexterity" value="2"/>
+            <stat name="Constitution" value="1"/>
+            <grant type="Size" id="ID_SIZE_MEDIUM"/>
+            <stat name="Innate Speed" Value="30" bonus="base"/>
+            <grant name="Vision" id="ID_VISION_DARKVISION"/>
+            <grant name="Racial Rrait" id="ID_NO_RACIAL_TRAIT_URAIA_AGE_OLD_ANCESTRY"/>
+            <grant name="Racial Trait" id="ID_NO_RACIAL_TRAIT_URAIA_WAYWARD PEOPLE"/>
+            <grant name="Language" id="ID_LANGUAGE_COMMON"/>
+            <grant name="Language" id="ID_NO_LANGUAGE_SIGN_LANGUAGE"/>
+            <grant name="Language" id="ID_NO_LANGUAGE_LIGHT_SIGNALLING"/>
+        </rules>
+    </element>
+
+    <element name="Age Old Ancestry" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_URAIA_AGE_OLD_ANCESTRY">
+        <description>
+            <p>Stemming from an ancient group of people, you are less phased by the whims of the world. You have advantage on saving throws against being frightened and against spells that would alter your appearance.</p>
+        </description>
+        <sheet>
+            <p>Stemming from an ancient group of people, you are less phased by the whims of the world. You have advantage on saving throws against being frightened and against spells that would alter your appearance.</p>
+        </sheet>
+    </element>
+
+    <element name="Wayward People" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_URAIA_WAYWARD PEOPLE">
+        <description>
+            <p>You have adapted to the desert and the ways of Vestus, making you knowledgeable in the wild. You may roll a d10 and add the result to any survival, nature or history check you make. You may do so up to your proficiency bonus, which recharges after a long rest.</p>
+        </description>
+        <sheet>
+            <p>You have adapted to the desert and the ways of Vestus, making you knowledgeable in the wild. You may roll a d10 and add the result to any survival, nature or history check you make. You may do so up to your proficiency bonus, which recharges after a long rest.</p>
+        </sheet>
+    </element>
+</elements>
+
