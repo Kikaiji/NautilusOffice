@@ -3,7 +3,7 @@
 	<info>
         <name>Nautilus Office</name>
         <description> <p><strong><em>Praise the stars, for they are merciful tonight</em></strong></p> <p>Blip blop, your dick is now a knob!</p> </description>
-        <update version="0.0.1" >
+        <update version="0.0.2" >
             <file name="nautilus-office.index" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/nautilus-office.index" />
         </update>
     </info>
@@ -20,5 +20,6 @@
         <file name="race-ancient-harpy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-ancient-harpy.xml" />
         <file name="race-awoken.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-awoken.xml" />
         <file name="revised-cantrips.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Spells/revised-cantrips.xml" />
+        <file name="race-vestus-fairy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-vestus-fairy.xml"/>
     </files>
 </index>

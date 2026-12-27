@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <name>Vestus Fairy</name>
+        <update version="0.0.1">
+            <file name="vestus-fairy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-vestus-fairy.xml"/>
+        </update>
+    </info>
+    
     <element name="Vestus Fairy" type="Race" source="Nautilus Office" id="ID_NO_RACE_FAIRY">
         <description> 
             <h4>VESTUS FAIRY FEATURES</h4>
