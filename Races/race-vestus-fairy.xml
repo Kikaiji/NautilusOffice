@@ -6,7 +6,7 @@
             <file name="vestus-fairy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-vestus-fairy.xml"/>
         </update>
     </info>
-    
+
     <element name="Vestus Fairy" type="Race" source="Nautilus Office" id="ID_NO_RACE_FAIRY">
         <description> 
             <h4>VESTUS FAIRY FEATURES</h4>
@@ -59,7 +59,7 @@
         </rules>
     </element>
 
-    <element name="Fairy Magic" type="Racial Trait" source="Nautilus Offce" id="ID_NO_RACIAL_TRAIT_FAIRY_MAGIC">
+    <element name="Fairy Magic" type="Racial Trait" source="Nautilus Office" id="ID_NO_RACIAL_TRAIT_FAIRY_MAGIC">
 		<description>
 			<p>You know the <i>druidcraft</i> cantrip.</p> 
 			<p class="indent">Starting at 3rd level, you can cast the <i>faerie fire</i> spell with this trait. Starting at 5th level, you can also cast the <i>enlarge/reduce</i> spell with this trait. Once you cast the <i>faerie fire</i> or <i>enlarge/reduce</i> with this trait, you can't cast that spell with it again until you finish a long rest. You can also cast either of those spells using any spell slots you have of the appropriate level.</p>
