@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <name>Languages</name>
+        <update version="0.0.1">
+            <file name="languages.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/languages.xml"/>
+        </update>
+    </info>
+
     <element name="Sign Language" type="Language" source="Nautilus Office" id="ID_NO_LANGUAGE_SIGN_LANGUAGE">
 	<description>
 		<p>A non-verbal language focusing on visual-manual modality, it is conveyed by primarily hand, arm and finger movements.</p>
