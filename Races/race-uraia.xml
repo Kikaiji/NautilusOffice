@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <name>Uraia</name>
+        <update version="0.0.1">
+            <file name="race-uraia.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-uraia.xml"/>
+        </update>
+    </info>
+
     <element name="Uraia" type="Race" source="Nautilus Office" id="ID_NO_RACE_URAIA">
         <description>
             <h4>DESCRIPTION</h4>
