@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="items-stringed-instruments.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-stringed-instruments.xml" />
+        </update>
+    </info>
     <element name="Violin" type="Item" source="Nautilus Office" id="ID_NO_INSTRUMENT_VIOLIN">
         <supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
         <description>

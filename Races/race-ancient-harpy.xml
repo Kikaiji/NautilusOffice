@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="race-ancient-harpy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-ancient-harpy.xml" />
+        </update>
+    </info>
     <element name="Ancient Harpy" type="Race" source="Nautilus Office" id="ID_NO_RACE_ANCIENT_HARPY">
         <description>
             <p>Brought upon through a desperate attempt to save themselves from death, the harpies escaped from another world. Very little about them is known, and unlike their wild counterparts, retain their sense of self and do not dwell into mindless hunger.</p>

@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="items-wondrous-items.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Items/items-wondrous-items.xml" />
+        </update>
+    </info>
     <element name="All-Purpose Tool" type="Magic Item" source="Nautilus Office" id="ID_NO_MAGIC_ITEM_ALL_PURPOSE_TOOL">
         <description>
             <p><i>A small switchblade that is marked with a rune of Gond, god of the crafts.</i></p>

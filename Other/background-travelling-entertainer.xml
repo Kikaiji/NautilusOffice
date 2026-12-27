@@ -1,4 +1,9 @@
 <elements>
+    <info>
+        <update version="0.0.1">
+            <file name="background-travelling-entertainer.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Other/background-travelling-entertainer.xml" />
+        </update>
+    </info>
     <element name="Travelling Entertainer" type="Background" source="Nautilus Office" id="ID_NO_BACKGROUND_TRAVELLING_ENTERTAINER">
         <description>
             <p>Years of travelling around cities and towns has led you to gather some skills, and being an entertainer can come with obstacles. Your charm and learning have you helped you survive so far, even if it requires some shady business.</p>
