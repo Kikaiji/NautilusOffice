@@ -2,7 +2,7 @@
 <elements>
     <info>
         <name>Vestus Fairy</name>
-        <update version="0.0.1">
+        <update version="0.0.2">
             <file name="vestus-fairy.xml" url="https://raw.githubusercontent.com/Kikaiji/NautilusOffice/refs/heads/main/Races/race-vestus-fairy.xml"/>
         </update>
     </info>
